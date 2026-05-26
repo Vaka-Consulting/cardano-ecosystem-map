@@ -1,0 +1,29 @@
+- id: foundation
+  name: Foundation
+  order: 1
+  description: Base blockchain, ledger, consensus, networking, staking, and governance primitives.
+
+- id: protocol-and-scaling
+  name: Protocol and Scaling
+  order: 2
+  description: Protocols and extensions that expand Cardano's scalability, interoperability, or operating model.
+
+- id: developer-and-integration
+  name: Developer and Integration
+  order: 3
+  description: Tooling, SDKs, APIs, indexing services, wallet infrastructure, and developer platforms.
+
+- id: assets-and-domain-primitives
+  name: Assets and Domain Primitives
+  order: 4
+  description: Native assets, stablecoins, identity credentials, tokenized real-world assets, and registries.
+
+- id: applications
+  name: Applications
+  order: 5
+  description: User-facing apps such as DeFi, marketplaces, gaming, social, enterprise, and public-sector solutions.
+
+- id: ecosystem-and-adoption
+  name: Ecosystem and Adoption
+  order: 6
+  description: Organizations, community bodies, researchers, and end-user groups that contribute to or use the ecosystem.

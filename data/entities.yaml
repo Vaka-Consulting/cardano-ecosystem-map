@@ -1,0 +1,756 @@
+- id: cardano
+  name: Cardano
+  entity_type: blockchain
+  layer: foundation
+  summary: Layer-1 blockchain platform and settlement layer for the wider ecosystem.
+  tags:
+    - layer-1
+    - settlement
+    - proof-of-stake
+  audience:
+    - core-builder
+    - stake-pool-operator
+    - retail-user
+    - enterprise
+    - government
+  links: {}
+  content_file: content/entities/cardano.md
+
+- id: ouroboros
+  name: Ouroboros
+  entity_type: protocol
+  layer: foundation
+  summary: Proof-of-stake consensus family underpinning Cardano.
+  tags:
+    - consensus
+    - protocol
+    - proof-of-stake
+  audience:
+    - core-builder
+    - researcher
+  links: {}
+
+- id: cardano-node
+  name: Cardano Node
+  entity_type: core-component
+  layer: foundation
+  summary: Core node implementation used to participate in the Cardano network.
+  tags:
+    - node
+    - networking
+    - infrastructure
+  audience:
+    - core-builder
+    - stake-pool-operator
+    - infrastructure-provider
+  links: {}
+
+- id: catalyst
+  name: Project Catalyst
+  entity_type: governance-program
+  subtype: innovation-fund
+  layer: ecosystem-and-adoption
+  summary: Community innovation and funding program within the Cardano ecosystem.
+  tags:
+    - governance
+    - funding
+    - community
+  audience:
+    - community-org
+    - product-team
+    - retail-user
+  links: {}
+
+- id: cardano-academy
+  name: Cardano Academy
+  entity_type: ecosystem-program
+  subtype: education-program
+  layer: ecosystem-and-adoption
+  summary: Education program helping ecosystem participants understand Cardano capabilities, use cases, and implementation possibilities.
+  tags:
+    - education
+    - enablement
+    - enterprise
+    - government
+  audience:
+    - enterprise
+    - government
+    - solution-provider
+  links: {}
+
+- id: venture-hub
+  name: Venture Hub
+  entity_type: ecosystem-program
+  subtype: accelerator-program
+  layer: ecosystem-and-adoption
+  summary: Accelerator and venture support program helping startups and entrepreneurs build within the Cardano ecosystem.
+  tags:
+    - accelerator
+    - startups
+    - venture
+    - entrepreneurship
+  audience:
+    - startup
+    - entrepreneur
+    - product-team
+  links: {}
+
+- id: example-startup-adoption-program
+  name: Example Startup Adoption Program
+  entity_type: ecosystem-program
+  subtype: startup-enablement-program
+  layer: ecosystem-and-adoption
+  summary: Placeholder program representing ecosystem support for technology startups building products on top of Cardano.
+  tags:
+    - placeholder
+    - startup
+    - adoption
+    - enablement
+  audience:
+    - startup
+    - entrepreneur
+    - product-team
+  links: {}
+
+- id: hydra
+  name: Hydra
+  entity_type: protocol
+  layer: protocol-and-scaling
+  summary: Scaling protocol for high-throughput, low-latency transaction processing.
+  tags:
+    - scaling
+    - layer-2
+    - protocol
+  audience:
+    - product-team
+    - infrastructure-provider
+    - enterprise
+  links: {}
+  content_file: content/entities/hydra.md
+
+- id: mithril
+  name: Mithril
+  entity_type: protocol
+  layer: protocol-and-scaling
+  summary: Protocol for stake-based certificate aggregation and fast state bootstrapping.
+  tags:
+    - state-sync
+    - certificates
+    - infrastructure
+  audience:
+    - infrastructure-provider
+    - core-builder
+  links: {}
+
+- id: sidechains
+  name: Cardano Sidechains
+  entity_type: protocol
+  layer: protocol-and-scaling
+  summary: Sidechain approach for extending Cardano with additional execution environments and domain-specific chains.
+  tags:
+    - interoperability
+    - sidechains
+    - protocol
+  audience:
+    - core-builder
+    - product-team
+    - enterprise
+  links: {}
+
+- id: aiken
+  name: Aiken
+  entity_type: developer-tool
+  layer: developer-and-integration
+  summary: Smart contract language and tooling for building on Cardano.
+  tags:
+    - smart-contracts
+    - language
+    - tooling
+  audience:
+    - product-team
+    - core-builder
+  links: {}
+
+- id: plutus
+  name: Plutus
+  entity_type: smart-contract-platform
+  layer: developer-and-integration
+  summary: Smart contract platform and execution model for Cardano.
+  tags:
+    - smart-contracts
+    - execution
+    - platform
+  audience:
+    - product-team
+    - core-builder
+  links: {}
+
+- id: marlowe
+  name: Marlowe
+  entity_type: developer-tool
+  layer: developer-and-integration
+  summary: Domain-specific tooling for financial contracts on Cardano.
+  tags:
+    - financial-contracts
+    - smart-contracts
+    - tooling
+  audience:
+    - product-team
+    - enterprise
+  links: {}
+
+- id: blockfrost
+  name: Blockfrost
+  entity_type: integration-service
+  subtype: api-platform
+  layer: developer-and-integration
+  summary: API platform and infrastructure service for building Cardano applications.
+  tags:
+    - api
+    - infrastructure
+    - developer-platform
+  audience:
+    - product-team
+    - infrastructure-provider
+    - enterprise
+  links: {}
+
+- id: mesh
+  name: Mesh
+  entity_type: developer-tool
+  layer: developer-and-integration
+  summary: Developer framework and SDKs for Cardano dApp development.
+  tags:
+    - sdk
+    - framework
+    - developer-platform
+  audience:
+    - product-team
+  links: {}
+
+- id: lace
+  name: Lace
+  entity_type: wallet
+  subtype: end-user-wallet
+  layer: developer-and-integration
+  summary: Wallet product for accessing and using Cardano-based applications and assets.
+  tags:
+    - wallet
+    - user-access
+    - infrastructure
+  audience:
+    - retail-user
+    - enterprise
+  links: {}
+
+- id: yoroi
+  name: Yoroi
+  entity_type: wallet
+  subtype: end-user-wallet
+  layer: developer-and-integration
+  summary: Cardano wallet used by retail participants to hold and use assets.
+  tags:
+    - wallet
+    - retail
+    - user-access
+  audience:
+    - retail-user
+  links: {}
+
+- id: native-assets
+  name: Native Assets
+  entity_type: asset-class
+  layer: assets-and-domain-primitives
+  summary: User-defined assets issued directly on Cardano without custom smart contract standards.
+  tags:
+    - tokens
+    - native-assets
+    - primitives
+  audience:
+    - product-team
+    - retail-user
+    - enterprise
+  links: {}
+
+- id: stablecoins
+  name: Stablecoins
+  entity_type: asset-class
+  layer: assets-and-domain-primitives
+  summary: Value-pegged token classes and supporting issuance models on Cardano.
+  tags:
+    - tokens
+    - payments
+    - stablecoins
+  audience:
+    - retail-user
+    - enterprise
+  links: {}
+
+- id: nfts
+  name: NFTs
+  entity_type: asset-class
+  layer: assets-and-domain-primitives
+  summary: Non-fungible asset class used across collectibles, gaming, membership, and identity use cases.
+  tags:
+    - nfts
+    - collectibles
+    - media
+  audience:
+    - retail-user
+    - product-team
+    - enterprise
+  links: {}
+
+- id: decentralized-identity
+  name: Decentralized Identity
+  entity_type: asset-class
+  layer: assets-and-domain-primitives
+  summary: Identity credentials and trust frameworks built using Cardano-based primitives.
+  tags:
+    - identity
+    - credentials
+    - trust
+  audience:
+    - enterprise
+    - government
+    - retail-user
+  links: {}
+
+- id: tokenized-rwa
+  name: Tokenized Real-World Assets
+  entity_type: asset-class
+  layer: assets-and-domain-primitives
+  summary: Real-world claims and instruments represented using Cardano-based tokenization models.
+  tags:
+    - rwa
+    - tokenization
+    - enterprise
+  audience:
+    - enterprise
+    - government
+    - institutional-participant
+  links: {}
+
+- id: minswap
+  name: Minswap
+  entity_type: application
+  subtype: defi-dex
+  layer: applications
+  summary: Decentralized exchange application in the Cardano ecosystem.
+  tags:
+    - defi
+    - dex
+    - trading
+  audience:
+    - retail-user
+  links: {}
+
+- id: sundaeswap
+  name: SundaeSwap
+  entity_type: application
+  subtype: defi-dex
+  layer: applications
+  summary: Decentralized exchange and DeFi application on Cardano.
+  tags:
+    - defi
+    - dex
+    - liquidity
+  audience:
+    - retail-user
+  links: {}
+
+- id: liqwid
+  name: Liqwid
+  entity_type: application
+  subtype: defi-lending
+  layer: applications
+  summary: Lending and borrowing application in the Cardano DeFi ecosystem.
+  tags:
+    - defi
+    - lending
+    - borrowing
+  audience:
+    - retail-user
+    - institutional-participant
+  links: {}
+
+- id: jpg-store
+  name: JPG Store
+  entity_type: application
+  subtype: nft-marketplace
+  layer: applications
+  summary: NFT marketplace application serving creators, collectors, and communities.
+  tags:
+    - nft-marketplace
+    - collectibles
+    - retail
+  audience:
+    - retail-user
+    - creator
+  links: {}
+
+- id: example-enterprise-service
+  name: Example Enterprise Service
+  entity_type: application
+  subtype: enterprise-saas
+  layer: applications
+  summary: Placeholder SaaS-like service representing a standardized enterprise-facing offering built on Cardano capabilities.
+  tags:
+    - placeholder
+    - enterprise
+    - saas
+  audience:
+    - enterprise
+    - solution-provider
+  links: {}
+
+- id: example-government-service
+  name: Example Government Service
+  entity_type: application
+  subtype: government-saas
+  layer: applications
+  summary: Placeholder service representing a standardized public-sector offering built on Cardano capabilities.
+  tags:
+    - placeholder
+    - government
+    - public-sector
+  audience:
+    - government
+    - solution-provider
+  links: {}
+
+- id: midnight
+  name: Midnight
+  entity_type: protocol
+  layer: protocol-and-scaling
+  summary: Privacy-oriented blockchain and protocol initiative associated with the broader Cardano ecosystem.
+  tags:
+    - privacy
+    - sidechain
+    - protocol
+  audience:
+    - enterprise
+    - government
+    - institutional-participant
+  links: {}
+
+- id: iog
+  name: Input Output Global
+  entity_type: organization
+  subtype: engineering-organization
+  layer: ecosystem-and-adoption
+  summary: Engineering and research organization contributing to Cardano's core technology and protocols.
+  tags:
+    - organization
+    - engineering
+    - research
+  audience: []
+  links: {}
+
+- id: cardano-foundation
+  name: Cardano Foundation
+  entity_type: organization
+  subtype: stewardship-organization
+  layer: ecosystem-and-adoption
+  summary: Stewardship and ecosystem organization supporting Cardano adoption, standards, and governance.
+  tags:
+    - organization
+    - stewardship
+    - adoption
+  audience: []
+  links: {}
+
+- id: emurgo
+  name: EMURGO
+  entity_type: organization
+  subtype: commercial-organization
+  layer: ecosystem-and-adoption
+  summary: Commercial and venture-oriented organization building products and supporting Cardano ecosystem growth.
+  tags:
+    - organization
+    - venture
+    - products
+  audience: []
+  links: {}
+
+- id: intersect
+  name: Intersect
+  entity_type: organization
+  subtype: membership-organization
+  layer: ecosystem-and-adoption
+  summary: Member-based organization supporting coordination and governance within the Cardano ecosystem.
+  tags:
+    - governance
+    - membership
+    - coordination
+  audience: []
+  links: {}
+
+- id: cardano-trusted-partner-network
+  name: Cardano Trusted Partner Network
+  entity_type: ecosystem-program
+  subtype: trust-network
+  layer: ecosystem-and-adoption
+  summary: Decentralized reputation and certification program for discovering trusted Cardano ecosystem service providers.
+  tags:
+    - trust
+    - certification
+    - partner-network
+    - discovery
+  audience:
+    - solution-provider
+    - enterprise
+    - government
+  links: {}
+
+- id: bd-network
+  name: BD Network
+  entity_type: ecosystem-program
+  subtype: business-development-network
+  layer: ecosystem-and-adoption
+  summary: Ecosystem-wide business development network coordinating demand generation, partner discovery, and lead routing across regions.
+  tags:
+    - business-development
+    - coordination
+    - lead-generation
+    - ecosystem-growth
+  audience:
+    - enterprise
+    - government
+    - solution-provider
+  links: {}
+
+- id: bd-network-central
+  name: BD Network Central Team
+  entity_type: actor-group
+  subtype: coordination-team
+  layer: ecosystem-and-adoption
+  summary: Central coordinating team responsible for strategy, oversight, and cross-region alignment of the BD Network.
+  tags:
+    - business-development
+    - coordination
+    - central-team
+  audience: []
+  links: {}
+
+- id: bd-network-regional-teams
+  name: BD Network Regional Teams
+  entity_type: actor-group
+  subtype: regional-bd-team
+  layer: ecosystem-and-adoption
+  summary: Regional business development teams operating in different geographies to source and qualify opportunities.
+  tags:
+    - business-development
+    - regional
+    - field-teams
+  audience: []
+  links: {}
+
+- id: research-community
+  name: Research Community
+  entity_type: actor-group
+  subtype: academic-community
+  layer: ecosystem-and-adoption
+  summary: Researchers and academic contributors shaping protocol and ecosystem design.
+  tags:
+    - research
+    - academia
+  audience: []
+  links: {}
+
+- id: core-builder
+  name: Core Builders
+  entity_type: actor-group
+  subtype: technical-builder-group
+  layer: ecosystem-and-adoption
+  summary: Teams and individuals working on Cardano core infrastructure and protocols.
+  tags:
+    - builders
+    - core
+  audience: []
+  links: {}
+
+- id: product-team
+  name: Product Teams
+  entity_type: actor-group
+  subtype: product-builder-group
+  layer: ecosystem-and-adoption
+  summary: Teams building applications, protocols, and services on top of Cardano.
+  tags:
+    - builders
+    - product
+  audience: []
+  links: {}
+
+- id: solution-provider
+  name: Solution Providers
+  entity_type: actor-group
+  subtype: implementation-partner
+  layer: ecosystem-and-adoption
+  summary: Design and implementation firms that deliver bespoke or packaged solutions for enterprise and government clients.
+  tags:
+    - professional-services
+    - implementation
+    - consulting
+  audience: []
+  links: {}
+
+- id: infrastructure-provider
+  name: Infrastructure Providers
+  entity_type: actor-group
+  subtype: infrastructure-operator
+  layer: ecosystem-and-adoption
+  summary: Service operators providing APIs, hosting, indexing, wallets, and operational infrastructure.
+  tags:
+    - infrastructure
+    - services
+  audience: []
+  links: {}
+
+- id: stake-pool-operator
+  name: Stake Pool Operators
+  entity_type: actor-group
+  subtype: validator-operator
+  layer: ecosystem-and-adoption
+  summary: Operators securing the network and participating in proof-of-stake validation.
+  tags:
+    - staking
+    - operators
+  audience: []
+  links: {}
+
+- id: retail-user
+  name: Retail Users
+  entity_type: actor-group
+  subtype: end-user-segment
+  layer: ecosystem-and-adoption
+  summary: Individuals using wallets, assets, and applications in the Cardano ecosystem.
+  tags:
+    - end-users
+    - retail
+  audience: []
+  links: {}
+
+- id: enterprise
+  name: Enterprise Organizations
+  entity_type: actor-group
+  subtype: client-segment
+  layer: ecosystem-and-adoption
+  summary: Commercial organizations exploring or deploying Cardano-based solutions.
+  tags:
+    - enterprise
+    - adoption
+  audience: []
+  links: {}
+
+- id: government
+  name: Government Organizations
+  entity_type: actor-group
+  subtype: client-segment
+  layer: ecosystem-and-adoption
+  summary: Public-sector organizations evaluating or using Cardano-based systems.
+  tags:
+    - public-sector
+    - adoption
+  audience: []
+  links: {}
+
+- id: institutional-participant
+  name: Institutional Participants
+  entity_type: actor-group
+  subtype: financial-participant
+  layer: ecosystem-and-adoption
+  summary: Funds, regulated financial institutions, and other institutional market participants.
+  tags:
+    - institutions
+    - finance
+  audience: []
+  links: {}
+
+- id: community-org
+  name: Community Organizations
+  entity_type: actor-group
+  subtype: community-support-group
+  layer: ecosystem-and-adoption
+  summary: Grassroots groups, guilds, and ecosystem communities supporting engagement and education.
+  tags:
+    - community
+    - education
+  audience: []
+  links: {}
+
+- id: community
+  name: Communities
+  entity_type: actor-group
+  subtype: user-community
+  layer: ecosystem-and-adoption
+  summary: Informal or organized communities that participate in and benefit from tools, services, and applications across the Cardano ecosystem.
+  tags:
+    - community
+    - adopters
+    - groups
+  audience: []
+  links: {}
+
+- id: creator
+  name: Creators
+  entity_type: actor-group
+  subtype: creator-segment
+  layer: ecosystem-and-adoption
+  summary: Artists, studios, and creators using Cardano for publishing, collectibles, and membership models.
+  tags:
+    - creators
+    - media
+  audience: []
+  links: {}
+
+- id: startup
+  name: Startups
+  entity_type: actor-group
+  subtype: startup-segment
+  layer: ecosystem-and-adoption
+  summary: Early-stage ventures building products, services, or infrastructure in the Cardano ecosystem.
+  tags:
+    - startups
+    - venture
+    - builders
+  audience: []
+  links: {}
+
+- id: entrepreneur
+  name: Entrepreneurs
+  entity_type: actor-group
+  subtype: founder-segment
+  layer: ecosystem-and-adoption
+  summary: Founders and independent builders exploring new business opportunities in the Cardano ecosystem.
+  tags:
+    - founders
+    - entrepreneurship
+    - builders
+  audience: []
+  links: {}
+
+- id: researcher
+  name: Researchers
+  entity_type: actor-group
+  subtype: research-segment
+  layer: ecosystem-and-adoption
+  summary: Individuals and institutions studying, validating, and extending ecosystem concepts.
+  tags:
+    - research
+    - academics
+  audience: []
+  links: {}
+
+- id: trusted-attestor
+  name: Trusted Attestors
+  entity_type: actor-group
+  subtype: trust-attestor-group
+  layer: ecosystem-and-adoption
+  summary: Trusted ecosystem participants who can attest to the reputation, capability, or delivery quality of service providers.
+  tags:
+    - trust
+    - attestation
+    - reputation
+  audience: []
+  links: {}

@@ -1,0 +1,209 @@
+- id: secures
+  description: The source helps secure or operate the target.
+  source_types:
+    - actor-group
+    - organization
+    - core-component
+  target_types:
+    - blockchain
+    - protocol
+
+- id: builds
+  description: The source builds or develops the target.
+  source_types:
+    - organization
+    - actor-group
+  target_types:
+    - blockchain
+    - core-component
+    - protocol
+    - smart-contract-platform
+    - developer-tool
+    - integration-service
+    - wallet
+    - application
+    - ecosystem-program
+    - governance-program
+
+- id: supports
+  description: The source supports, stewards, or coordinates the target.
+  source_types:
+    - organization
+    - actor-group
+  target_types:
+    - blockchain
+    - protocol
+    - application
+    - ecosystem-program
+    - governance-program
+    - actor-group
+
+- id: advises
+  description: The source helps shape solution design, requirements, or implementation approach for the target.
+  source_types:
+    - organization
+    - actor-group
+  target_types:
+    - organization
+    - actor-group
+    - application
+
+- id: attests_to
+  description: The source provides a trust, certification, or reputation attestation about the target.
+  source_types:
+    - organization
+    - actor-group
+    - ecosystem-program
+    - governance-program
+  target_types:
+    - organization
+    - actor-group
+    - application
+
+- id: coordinates
+  description: The source coordinates the activities, direction, or operations of the target.
+  source_types:
+    - organization
+    - actor-group
+    - ecosystem-program
+    - governance-program
+  target_types:
+    - actor-group
+    - ecosystem-program
+    - governance-program
+
+- id: implements_for
+  description: The source implements or delivers solutions on behalf of the target client segment or organization.
+  source_types:
+    - organization
+    - actor-group
+  target_types:
+    - organization
+    - actor-group
+    - application
+
+- id: governs
+  description: The source participates in governance or stewardship of the target.
+  source_types:
+    - organization
+    - actor-group
+  target_types:
+    - blockchain
+    - governance-program
+    - protocol
+
+- id: depends_on
+  description: The source requires the target in order to function.
+  source_types:
+    - protocol
+    - smart-contract-platform
+    - developer-tool
+    - integration-service
+    - wallet
+    - application
+    - ecosystem-program
+    - asset-class
+    - core-component
+  target_types:
+    - blockchain
+    - protocol
+    - core-component
+    - smart-contract-platform
+    - integration-service
+    - asset-class
+
+- id: enables
+  description: The source makes the target possible or easier to use.
+  source_types:
+    - blockchain
+    - protocol
+    - smart-contract-platform
+    - developer-tool
+    - integration-service
+    - wallet
+    - asset-class
+    - ecosystem-program
+  target_types:
+    - protocol
+    - developer-tool
+    - integration-service
+    - wallet
+    - asset-class
+    - application
+
+- id: uses
+  description: The source uses, accesses, or interacts with the target.
+  source_types:
+    - actor-group
+    - organization
+    - application
+  target_types:
+    - blockchain
+    - protocol
+    - developer-tool
+    - integration-service
+    - wallet
+    - asset-class
+    - application
+    - ecosystem-program
+    - governance-program
+
+- id: issues
+  description: The source issues or originates the target asset or primitive.
+  source_types:
+    - organization
+    - actor-group
+  target_types:
+    - asset-class
+
+- id: serves
+  description: The source primarily serves the target actor group.
+  source_types:
+    - protocol
+    - smart-contract-platform
+    - developer-tool
+    - integration-service
+    - wallet
+    - application
+    - ecosystem-program
+    - governance-program
+  target_types:
+    - actor-group
+
+- id: offers
+  description: The source offers a standardized service or packaged capability to the target user segment.
+  source_types:
+    - organization
+    - application
+    - integration-service
+    - wallet
+    - ecosystem-program
+  target_types:
+    - actor-group
+
+- id: refers_leads_to
+  description: The source routes qualified leads or opportunities to the target.
+  source_types:
+    - organization
+    - actor-group
+    - ecosystem-program
+    - governance-program
+  target_types:
+    - organization
+    - actor-group
+    - application
+    - integration-service
+
+- id: funds
+  description: The source provides funding support to the target.
+  source_types:
+    - organization
+    - ecosystem-program
+    - governance-program
+  target_types:
+    - protocol
+    - developer-tool
+    - integration-service
+    - wallet
+    - application
+    - actor-group

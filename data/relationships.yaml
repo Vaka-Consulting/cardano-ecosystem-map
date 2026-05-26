@@ -1,0 +1,551 @@
+- source: ouroboros
+  target: cardano
+  type: enables
+
+- source: cardano-node
+  target: cardano
+  type: secures
+
+- source: stake-pool-operator
+  target: cardano
+  type: secures
+
+- source: hydra
+  target: cardano
+  type: depends_on
+
+- source: mithril
+  target: cardano
+  type: depends_on
+
+- source: sidechains
+  target: cardano
+  type: depends_on
+
+- source: midnight
+  target: sidechains
+  type: depends_on
+
+- source: plutus
+  target: cardano
+  type: depends_on
+
+- source: aiken
+  target: plutus
+  type: depends_on
+
+- source: marlowe
+  target: plutus
+  type: depends_on
+
+- source: blockfrost
+  target: cardano
+  type: depends_on
+
+- source: mesh
+  target: blockfrost
+  type: depends_on
+
+- source: lace
+  target: cardano
+  type: depends_on
+
+- source: yoroi
+  target: cardano
+  type: depends_on
+
+- source: native-assets
+  target: cardano
+  type: depends_on
+
+- source: stablecoins
+  target: native-assets
+  type: depends_on
+
+- source: nfts
+  target: native-assets
+  type: depends_on
+
+- source: decentralized-identity
+  target: cardano
+  type: depends_on
+
+- source: tokenized-rwa
+  target: native-assets
+  type: depends_on
+
+- source: minswap
+  target: cardano
+  type: depends_on
+
+- source: minswap
+  target: plutus
+  type: depends_on
+
+- source: sundaeswap
+  target: cardano
+  type: depends_on
+
+- source: sundaeswap
+  target: plutus
+  type: depends_on
+
+- source: liqwid
+  target: cardano
+  type: depends_on
+
+- source: liqwid
+  target: plutus
+  type: depends_on
+
+- source: jpg-store
+  target: nfts
+  type: depends_on
+
+- source: example-enterprise-service
+  target: blockfrost
+  type: depends_on
+
+- source: example-enterprise-service
+  target: decentralized-identity
+  type: depends_on
+
+- source: example-enterprise-service
+  target: tokenized-rwa
+  type: depends_on
+
+- source: example-government-service
+  target: blockfrost
+  type: depends_on
+
+- source: example-government-service
+  target: decentralized-identity
+  type: depends_on
+
+- source: iog
+  target: cardano
+  type: builds
+
+- source: iog
+  target: ouroboros
+  type: builds
+
+- source: iog
+  target: cardano-node
+  type: builds
+
+- source: iog
+  target: hydra
+  type: builds
+
+- source: iog
+  target: mithril
+  type: builds
+
+- source: iog
+  target: midnight
+  type: builds
+
+- source: cardano-foundation
+  target: cardano
+  type: supports
+
+- source: cardano-foundation
+  target: government
+  type: supports
+
+- source: cardano-foundation
+  target: cardano-trusted-partner-network
+  type: supports
+
+- source: cardano-foundation
+  target: cardano-academy
+  type: supports
+
+- source: cardano-foundation
+  target: venture-hub
+  type: supports
+
+- source: cardano-foundation
+  target: example-startup-adoption-program
+  type: supports
+
+- source: emurgo
+  target: yoroi
+  type: builds
+
+- source: intersect
+  target: catalyst
+  type: supports
+
+- source: intersect
+  target: cardano-trusted-partner-network
+  type: supports
+
+- source: intersect
+  target: bd-network
+  type: supports
+
+- source: catalyst
+  target: product-team
+  type: funds
+
+- source: retail-user
+  target: lace
+  type: uses
+
+- source: retail-user
+  target: yoroi
+  type: uses
+
+- source: retail-user
+  target: minswap
+  type: uses
+
+- source: retail-user
+  target: sundaeswap
+  type: uses
+
+- source: retail-user
+  target: liqwid
+  type: uses
+
+- source: retail-user
+  target: jpg-store
+  type: uses
+
+- source: community
+  target: lace
+  type: uses
+
+- source: community
+  target: yoroi
+  type: uses
+
+- source: community
+  target: minswap
+  type: uses
+
+- source: community
+  target: jpg-store
+  type: uses
+
+- source: enterprise
+  target: blockfrost
+  type: uses
+
+- source: enterprise
+  target: solution-provider
+  type: uses
+
+- source: enterprise
+  target: cardano-academy
+  type: uses
+
+- source: enterprise
+  target: bd-network
+  type: uses
+
+- source: enterprise
+  target: cardano-trusted-partner-network
+  type: uses
+
+- source: enterprise
+  target: tokenized-rwa
+  type: uses
+
+- source: government
+  target: solution-provider
+  type: uses
+
+- source: government
+  target: cardano-academy
+  type: uses
+
+- source: government
+  target: bd-network
+  type: uses
+
+- source: government
+  target: cardano-trusted-partner-network
+  type: uses
+
+- source: government
+  target: decentralized-identity
+  type: uses
+
+- source: enterprise
+  target: example-enterprise-service
+  type: uses
+
+- source: government
+  target: example-government-service
+  type: uses
+
+- source: institutional-participant
+  target: stablecoins
+  type: uses
+
+- source: product-team
+  target: aiken
+  type: uses
+
+- source: startup
+  target: venture-hub
+  type: uses
+
+- source: startup
+  target: example-startup-adoption-program
+  type: uses
+
+- source: entrepreneur
+  target: venture-hub
+  type: uses
+
+- source: entrepreneur
+  target: example-startup-adoption-program
+  type: uses
+
+- source: product-team
+  target: plutus
+  type: uses
+
+- source: product-team
+  target: mesh
+  type: uses
+
+- source: solution-provider
+  target: blockfrost
+  type: uses
+
+- source: solution-provider
+  target: plutus
+  type: uses
+
+- source: solution-provider
+  target: decentralized-identity
+  type: uses
+
+- source: solution-provider
+  target: tokenized-rwa
+  type: uses
+
+- source: solution-provider
+  target: cardano-trusted-partner-network
+  type: uses
+
+- source: solution-provider
+  target: bd-network
+  type: uses
+
+- source: infrastructure-provider
+  target: blockfrost
+  type: uses
+
+- source: core-builder
+  target: cardano-node
+  type: uses
+
+- source: research-community
+  target: ouroboros
+  type: supports
+
+- source: trusted-attestor
+  target: cardano-trusted-partner-network
+  type: supports
+
+- source: cardano-academy
+  target: enterprise
+  type: serves
+
+- source: cardano-academy
+  target: government
+  type: serves
+
+- source: cardano-academy
+  target: solution-provider
+  type: serves
+
+- source: cardano-academy
+  target: community
+  type: serves
+
+- source: venture-hub
+  target: startup
+  type: serves
+
+- source: example-startup-adoption-program
+  target: startup
+  type: serves
+
+- source: venture-hub
+  target: entrepreneur
+  type: serves
+
+- source: example-startup-adoption-program
+  target: entrepreneur
+  type: serves
+
+- source: venture-hub
+  target: product-team
+  type: serves
+
+- source: example-startup-adoption-program
+  target: product-team
+  type: serves
+
+- source: venture-hub
+  target: startup
+  type: funds
+
+- source: example-startup-adoption-program
+  target: startup
+  type: funds
+
+- source: venture-hub
+  target: entrepreneur
+  type: funds
+
+- source: example-startup-adoption-program
+  target: entrepreneur
+  type: funds
+
+- source: bd-network-central
+  target: bd-network
+  type: coordinates
+
+- source: bd-network-central
+  target: bd-network-regional-teams
+  type: coordinates
+
+- source: bd-network
+  target: bd-network-regional-teams
+  type: coordinates
+
+- source: blockfrost
+  target: product-team
+  type: serves
+
+- source: lace
+  target: retail-user
+  type: serves
+
+- source: yoroi
+  target: retail-user
+  type: serves
+
+- source: hydra
+  target: product-team
+  type: serves
+
+- source: solution-provider
+  target: enterprise
+  type: serves
+
+- source: solution-provider
+  target: government
+  type: serves
+
+- source: solution-provider
+  target: enterprise
+  type: advises
+
+- source: solution-provider
+  target: government
+  type: advises
+
+- source: solution-provider
+  target: enterprise
+  type: implements_for
+
+- source: solution-provider
+  target: government
+  type: implements_for
+
+- source: trusted-attestor
+  target: solution-provider
+  type: attests_to
+
+- source: cardano-trusted-partner-network
+  target: solution-provider
+  type: attests_to
+
+- source: cardano-trusted-partner-network
+  target: enterprise
+  type: serves
+
+- source: cardano-trusted-partner-network
+  target: government
+  type: serves
+
+- source: bd-network
+  target: enterprise
+  type: serves
+
+- source: bd-network
+  target: government
+  type: serves
+
+- source: bd-network-regional-teams
+  target: enterprise
+  type: serves
+
+- source: bd-network-regional-teams
+  target: government
+  type: serves
+
+- source: bd-network
+  target: solution-provider
+  type: refers_leads_to
+
+- source: bd-network
+  target: example-enterprise-service
+  type: refers_leads_to
+
+- source: bd-network
+  target: example-government-service
+  type: refers_leads_to
+
+- source: bd-network-regional-teams
+  target: solution-provider
+  type: refers_leads_to
+
+- source: bd-network-regional-teams
+  target: example-enterprise-service
+  type: refers_leads_to
+
+- source: bd-network-regional-teams
+  target: example-government-service
+  type: refers_leads_to
+
+- source: decentralized-identity
+  target: enterprise
+  type: serves
+
+- source: decentralized-identity
+  target: government
+  type: serves
+
+- source: decentralized-identity
+  target: enterprise
+  type: offers
+
+- source: decentralized-identity
+  target: government
+  type: offers
+
+- source: example-enterprise-service
+  target: enterprise
+  type: serves
+
+- source: example-enterprise-service
+  target: enterprise
+  type: offers
+
+- source: example-government-service
+  target: government
+  type: serves
+
+- source: example-government-service
+  target: government
+  type: offers
